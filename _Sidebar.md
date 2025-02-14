@@ -1,1 +1,1 @@
-*[API References](https://rumious-doc.netlify.app)
+[API References](https://rumious-doc.netlify.app)
